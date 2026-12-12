@@ -1,2 +1,8 @@
 record_id,date,project,batch,source_partner,research_phase,operator,prereg_commit,raw_file,raw_sha256,verdict,notes
 CEA-B1,2026-12-12,garden-cea,batch1,-,Confirmatory,QwenWork(author-directed),726990ac363d8ac4e6decb0bfd8e1d0c2daff12b,docs/CEA-B1-RESULT.md,7edc87fb0b1f6aa297d6a1b21462d4cfc5175a461cc12d17b237eadc31156600,未通过,平台总论14条量化主张 sourced=1 self=1 bare=12; SUP=7.1%; v1抽取丢hyperlink已修正并留痕
+CEA-B2-植物,2026-12-12,garden-cea,batch2,-,Confirmatory,QwenWork(author-directed),53eda975d5df8f5230d7f6d11500a53fa8c90b9c,docs/CEA-B2-RESULT.md,20105096b4be4fda52624754ae2b455fb65cf9cb12e89ccf0a7acfb9704a30f6,证据不足,SUP=0.0% n=3
+CEA-B2-高值,2026-12-12,garden-cea,batch2,-,Confirmatory,QwenWork(author-directed),53eda975d5df8f5230d7f6d11500a53fa8c90b9c,docs/CEA-B2-RESULT.md,20105096b4be4fda52624754ae2b455fb65cf9cb12e89ccf0a7acfb9704a30f6,未通过,SUP=14.3% n=7
+CEA-B2-算力,2026-12-12,garden-cea,batch2,-,Confirmatory,QwenWork(author-directed),53eda975d5df8f5230d7f6d11500a53fa8c90b9c,docs/CEA-B2-RESULT.md,20105096b4be4fda52624754ae2b455fb65cf9cb12e89ccf0a7acfb9704a30f6,未通过,SUP=28.6% n=14
+CEA-B2-工厂,2026-12-12,garden-cea,batch2,-,Confirmatory,QwenWork(author-directed),53eda975d5df8f5230d7f6d11500a53fa8c90b9c,docs/CEA-B2-RESULT.md,20105096b4be4fda52624754ae2b455fb65cf9cb12e89ccf0a7acfb9704a30f6,未通过,SUP=30.8% n=13
+CEA-B2-高值,2026-12-12,garden-cea,batch2,-,Confirmatory,QwenWork(author-directed),53eda975d5df8f5230d7f6d11500a53fa8c90b9c,docs/CEA-B2-RESULT.md,20105096b4be4fda52624754ae2b455fb65cf9cb12e89ccf0a7acfb9704a30f6,未通过,SUP=18.2% n=11
+CEA-B2-极端,2026-12-12,garden-cea,batch2,-,Confirmatory,QwenWork(author-directed),53eda975d5df8f5230d7f6d11500a53fa8c90b9c,docs/CEA-B2-RESULT.md,20105096b4be4fda52624754ae2b455fb65cf9cb12e89ccf0a7acfb9704a30f6,部分,SUP=42.9% n=14
