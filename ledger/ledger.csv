@@ -1,1 +1,2 @@
 record_id,date,project,batch,source_partner,research_phase,operator,prereg_commit,raw_file,raw_sha256,verdict,notes
+CEA-B1,2026-12-12,garden-cea,batch1,-,Confirmatory,QwenWork(author-directed),726990ac363d8ac4e6decb0bfd8e1d0c2daff12b,docs/CEA-B1-RESULT.md,7edc87fb0b1f6aa297d6a1b21462d4cfc5175a461cc12d17b237eadc31156600,未通过,平台总论14条量化主张 sourced=1 self=1 bare=12; SUP=7.1%; v1抽取丢hyperlink已修正并留痕
