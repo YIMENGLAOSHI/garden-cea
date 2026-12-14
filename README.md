@@ -13,12 +13,12 @@
 
 | 项 | 值 |
 |---|---|
-| 一句话定位 | CEA | 受控环境连续流生物制造迁移研究（平台总论+6领域迁移） |
+| 一句话定位 | CEA \| 受控环境连续流生物制造迁移研究（平台总论+6领域迁移） |
 | 所属体系 | 千界花园 · 研究线 |
 | 主语言 | Markdown |
 | 提交 / 最近推送 | 37 次提交 / 2026-12-12 |
 | 当前状态 | 🟢 活跃 |
-| 根目录内容 | `LICENSE/` `NOTICE.md` `corpus/` `docs/` `ledger/` `patents/` `s2_prereg/` `templates/` |
+| 根目录内容 | `LICENSE` `NOTICE.md` `corpus/` `docs/` `ledger/` `patents/` `s2_prereg/` `templates/` |
 
 > 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
