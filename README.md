@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Markdown` · 最近推送 2026-12-15 · 43 次提交 · **千界花园 · 研究线**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Markdown` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-cea/commits/main) · **千界花园 · 研究线**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 七论体系：**平台总论**（A–F 轮野生草本底盘 → 模块化可编程生物制造园区）+ **六个领域迁移**（PMF 植物分子农业 / 高值中药材植物工厂 / 算力余热发酵园区 / 工厂化 RAS / 高值微藻 / 极端环境生命保障）。全部为**概念设计与工程迁移路线**文档——无实验室、无中试；测量与实施写成外协执行。
 
@@ -68,10 +68,10 @@ PY
 
 | 项目 | 关系 |
 |---|---|
-| [garden-feasibility](https://github.com/yimeng2026/garden-feasibility) | 可行性评分方法可复用于本线各迁移方案 |
-| [garden-forecast-null](https://github.com/yimeng2026/garden-forecast-null) | 产能/成本预测主张须过零模型 |
-| [garden-claimcheck](https://github.com/yimeng2026/garden-claimcheck) | 引文-主张核对 |
-| [garden-index](https://github.com/yimeng2026/garden-index) | 总目录 |
+| [garden-feasibility](https://github.com/YIMENGLAOSHI/garden-feasibility) | 可行性评分方法可复用于本线各迁移方案 |
+| [garden-forecast-null](https://github.com/YIMENGLAOSHI/garden-forecast-null) | 产能/成本预测主张须过零模型 |
+| [garden-claimcheck](https://github.com/YIMENGLAOSHI/garden-claimcheck) | 引文-主张核对 |
+| [garden-index](https://github.com/YIMENGLAOSHI/garden-index) | 总目录 |
 
 ## 语料
 `corpus/00-06`（7 份 docx 总论，作者：合成生物学与受控环境研究组，2026-12）。
